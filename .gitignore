@@ -1,0 +1,7 @@
+vendor/
+fonts/cache/
+fonts/Gotham*
+.DS_Store
+badge-*.pdf
+Mimi
+Peggy
