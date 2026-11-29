@@ -3,12 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GUM Name Badge</title>
+<title>Create XP GUM badge</title>
 <style>
   :root { --teal: #00a5c0; --teal-dark: #00879d; --orange: #ec7a24; }
   * { box-sizing: border-box; }
   body {
-    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 20px;
     background: var(--teal); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     padding: 16px;
   }
@@ -30,11 +31,12 @@
     background: var(--orange); border: 0; border-radius: 10px; cursor: pointer;
   }
   button:hover { filter: brightness(.95); }
+  footer { color: #fff; font-size: 14px; opacity: .9; }
 </style>
 </head>
 <body>
   <form class="card" action="badge.php" method="get">
-    <h1>here to Serve badge</h1>
+    <h1>Create XP GUM badge</h1>
     <p class="sub">Fill in the name and press Download PDF.</p>
 
     <label for="first">First name</label>
@@ -49,5 +51,6 @@
     <input type="hidden" name="download" value="1">
     <button type="submit">Download PDF</button>
   </form>
+  <footer>Created by Crosspoint Church</footer>
 </body>
 </html>
